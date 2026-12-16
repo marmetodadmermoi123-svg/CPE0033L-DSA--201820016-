@@ -3,16 +3,16 @@ from record_adt import LibraryBookADT
 student_id = "201820016"
 capacity = 6
 
+readings = [7, 10, 13, 16, 19, 22]
+
 adt = LibraryBookADT(student_id, capacity)
 
-adt.insert_record(7)
-adt.insert_record(10)
-adt.insert_record(13)
-adt.insert_record(16)
-adt.insert_record(19)
-adt.insert_record(22)
+for reading in readings:
+    adt.insert_record(reading)
+
+adt.insert_record(25)
 
 adt.display_all()
 
-result = adt.compute_refined_metric()
-print("Result:", result)
+metrics = adt.compute_refined_metric()
+print("Refined Metrics:", metrics)
